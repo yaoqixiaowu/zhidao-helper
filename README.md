@@ -8,7 +8,7 @@
 
 > ## ⬇️ 不想装 Python？
 >
-> 去 [**Releases**](../../releases/latest) 下 `zda.exe` 免安装包，解压双击 `开始.bat` 就能用。
+> 直接下 **[zda-win64-portable.zip](https://github.com/yaoqixiaowu/zhidao-helper/releases/latest/download/zda-win64-portable.zip)**（49 MB），解压双击 `开始.bat` 就能用。
 > 三步：`1` 登录扫码 → `2` 刷课 → `3` 做作业。全程不装任何东西。
 
 ---
@@ -56,7 +56,7 @@ zda.exe report       # 出成绩报告
 ## 目录
 
 ```
-zda.exe         免安装主程序 ← 不用装 Python（49 MB，自解压）
+zda.exe         免安装主程序 ← 在 Releases 里下载（49 MB，自解压）
 zda.py          同功能的源码版（有 Python 时用，22 KB）
 patch_zhs.py    给底层的 zhs 打补丁，修资源列表解析崩溃（python 版必打，exe 内置）
 AGENT.md        给 AI 的完整操作手册 ← 重点
