@@ -1,0 +1,34 @@
+# 登录态、题库、真实答题数据 —— 绝对不能提交
+.zhs/
+bank/
+cookies.json
+*.cookies
+
+# 运行产物
+work/*.json
+!work/SAMPLE_answers.json
+work/*.md
+!work/SAMPLE.md
+REPORT.md
+scan.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+
+# 打包产物
+dist/
+build/
+*.zip
+*.exe
+!zda.exe
+
+# 日志
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
